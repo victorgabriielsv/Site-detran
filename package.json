@@ -1,0 +1,17 @@
+{
+  "name": "detran-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redesign acadêmico do portal DETRAN-PE: front-end estático, API em Node.js e validações em Python",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "python3 -m unittest discover -s python -v && node --test server/api.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
